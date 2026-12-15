@@ -1,0 +1,24 @@
+=====================================================
+  GESTION SP • XI PROJECT • FIFA 27   by ¡BooP!
+  Fiche à remplir avant de lancer le bot
+=====================================================
+
+1) Dans le portail développeur Discord (https://discord.com/developers/applications)
+   - Crée l'application "Gestion SP", onglet Bot -> Reset Token -> copie le token.
+   - Active l'intent privilégié : SERVER MEMBERS INTENT  (obligatoire).
+   - (MESSAGE CONTENT INTENT : NON nécessaire.)
+
+2) Copie .env.example en .env puis remplis :
+
+   DISCORD_TOKEN   = ______________________________________
+   OWNER_IDS       = ______________ (ton ID Discord, facultatif)
+   MAIN_GUILD_ID   = ______________ (ID du serveur XI PROJECT)
+   LOG_GUILD_ID    = ______________ (ID du serveur de logs)
+   SYNC_GUILD_IDS  = (laisser vide)
+
+3) Une fois le bot lancé et invité sur LES DEUX serveurs :
+   - Serveur de logs : /installer_logs   (crée tous les salons de logs + tickets)
+   - Serveur XI PROJECT : /panel -> Salons : choisir "Salon des disponibilités"
+     et "Salon général" ; Rôles : "Rôle joueurs" (et "Rôle staff" sur le serveur de logs).
+
+4) Test : /dispo_semaine  (aperçu -> Valider)
